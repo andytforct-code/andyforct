@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Volunteer | Andy T for CT</title>
+  <meta name="description" content="Volunteer with Andy Tedford for Connecticut State Representative." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Andy T for CT home"><img src="assets/img/logo-white-bg.png" alt="Andy Tedford for State Rep logo"></a>
+    <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav"><a href="index.html">Home</a><a href="about.html">About Andy</a><a href="donate.html">Donate</a><a class="active" href="volunteer.html">Volunteer</a></nav>
+  </header>
+
+  <main>
+    <section class="page-hero volunteer-hero">
+      <div class="container narrow">
+        <p class="eyebrow">Volunteer with Andy</p>
+        <h1>Join the team and help reach Vernon voters.</h1>
+        <p class="lead">Whether you can knock doors, make calls, host a conversation, or put up a lawn sign, there is a place for you on Team Andy.</p>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container form-grid">
+        <div>
+          <p class="section-kicker">Ways to help</p>
+          <h2>Every volunteer makes a difference.</h2>
+          <ul class="check-list">
+            <li>Knock doors with the campaign</li>
+            <li>Make calls or send texts</li>
+            <li>Host a meet-and-greet</li>
+            <li>Display a lawn sign</li>
+            <li>Share Andy’s message with neighbors</li>
+          </ul>
+        </div>
+        <form class="volunteer-form" action="mailto:AndyTforCT@gmail.com" method="post" enctype="text/plain">
+          <label>Name <input name="name" type="text" required></label>
+          <label>Email <input name="email" type="email" required></label>
+          <label>Phone <input name="phone" type="tel"></label>
+          <label>How would you like to help?
+            <textarea name="message" rows="5" placeholder="Lawn sign, canvassing, calls, hosting an event, etc."></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send Volunteer Info</button>
+          <p class="form-note">Tip: For a more polished setup, replace this mailto form with a Google Form, Jotform, or campaign CRM form link.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><img class="footer-logo" src="assets/img/logo-white-bg.png" alt="Andy Tedford for State Rep logo"><p>Vernon • Connecticut District 56</p></div>
+      <div><strong>Quick Links</strong><a href="index.html">Home</a><a href="about.html">About Andy</a><a href="donate.html">Donate</a></div>
+      <div><strong>Contact</strong><a href="mailto:AndyTforCT@gmail.com">AndyTforCT@gmail.com</a></div>
+    </div>
+    <div class="disclaimer"><strong>Andy T for CT</strong><br>Paid for by Connor Yanicky, Treasurer.<br>Approved by Andy Tedford</div>
+  </footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>
